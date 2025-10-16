@@ -1,0 +1,91 @@
+<!doctype html>
+<html>
+<head>
+  <title>Mindfield Online</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=us-ascii" />
+  <link href="content.css" rel="stylesheet" type="text/css">
+  <script src="jquery-3.7.1.min.js"></script>
+  <script src="content.js"></script>
+</head>
+
+<body>
+
+<!--LOGO-->
+<div id="logo_box"><a href="#"><img src="images/logo.png" alt="MF" class="logo"></a></div>
+
+<!--ERROR_BOX-->
+<div id="error_box" class="box error">
+  <h2>Error</h2>
+  <p>An error has occurred, please try again later.</p>
+</div>
+
+<!--LOGIN-->
+<div id="login_spinner" class="spinner"><span>Checking login status...</span></div>
+<div id="login_box" class="box">
+  <form method="post" name="login" id="login">
+    <div class="login_row"><input id="e" name="e" autocomplete="email" type="text" placeholder='Email Address'></div>
+    <div class="login_row"><input id="p" name="p" autocomplete="off" type="password" placeholder='Password'></div>
+    <div class="login_row"><a href="#" target="_blank">Forget your password?</a> | <a href="privacy.html" target="_blank">Privacy Policy</a> | <a href="#" target="_blank">FAQ</a></div>
+    <div class="login_row"><button type="button" id="submit">Login</button></div>
+  </form>
+</div>
+
+<!--BALANCE-->
+<div id="balance_box" class="tab">
+  <div id="balance_header" class="header"></div>
+  <div id="balance_spinner" class="spinner"><span>Checking Balance...</span></div>
+  <div class="balance_row clear">Balance: <span id="data_balance"></span></div>
+  <div class="balance_row">Credit Count: <span id="data_creditcount"></span></div>
+  <div class="balance_row"><span id="data_cashout"><a href="#" target="_blank">Cashout</a></span></div>
+  <div class="clear"></div>
+</div>
+
+<!--PREMIER-->
+<div id="premier_box" class="tab">
+  <div id="premier_header" class="header">Premier Studies<a href="#0" id="premier_slider" class="slider" style="display: none"></a></div>
+  <div id="premier_spinner" class="spinner"><span>Checking Premier Studies...</span></div>
+  <div id="premier_message"></div>
+  <div id="premier_table" class="clear table">
+    <div class="thead row">
+      <div class="survey_number cell">Survey Number</div>
+      <div class="survey_length cell">Length</div>
+      <div class="survey_incentive cell">Incentive</div>
+    </div>
+    <div id="premier_temp" class="data row">
+      <div class="survey_number cell"><a href="" target="_blank" class="survey_url"></a></div>
+      <div class="survey_length cell"></div>
+      <div class="survey_incentive cell"></div>
+    </div>
+  </div>
+</div>
+
+<!--GLOBAL-->
+<div id="global_box" class="tab">
+  <div id="global_header" class="header">Global Studies<a href="#0" id="global_slider" class="slider" style="display: none"></a></div>
+  <div id="global_spinner" class="spinner"><span>Checking Global Studies...</span></div>
+  <div id="global_message"></div>
+  <div id="global_table" class="table clear">
+    <div class="thead row">
+      <div class="survey_number cell">Survey Number</div>
+      <div class="survey_length cell">Length</div>
+      <div class="survey_incentive cell">Incentive</div>
+    </div>
+    <div id="global_temp" class="data row">
+      <div class="survey_number cell"><a href="" target="_blank" class="survey_url"></a></div>
+      <div class="survey_length cell"></div>
+      <div class="survey_incentive cell"></div>
+    </div>
+  </div>
+</div>
+
+<!--FOOT-->
+<div id="footer_box" class="box">
+  <a href="#" target="_blank">Home</a>
+  <a href="privacy.html" target="_blank">Privacy Policy</a>
+  <a href="#" target="_blank">FAQ</a>
+  <div id="copyright"></div>
+</div>
+
+
+</body>
+</html>
